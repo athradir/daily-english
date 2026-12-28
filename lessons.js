@@ -45,7 +45,11 @@ window.LESSONS = [
         "example": "I’ll pop into the chemist’s.",
         "exampleJa": "薬局にちょっと立ち寄るよ。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "pop into sth",
+        "spokenEnglish": "pop into something",
+        "displayPron": "pop IN-too sum-thing",
+        "displayMeaning": "〜にちょっと立ち寄る"
       },
       {
         "term": "pick up a few bits",
@@ -55,7 +59,10 @@ window.LESSONS = [
         "example": "I need to pick up a few bits.",
         "exampleJa": "ちょっと買い物をしないと。",
         "note": "bits はここでは細々としたもの。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "pick up a few bits",
+        "spokenEnglish": "pick up a few bits",
+        "displayPron": "pik up uh fyoo BITS"
       },
       {
         "term": "bother to do",
@@ -65,7 +72,11 @@ window.LESSONS = [
         "example": "He didn’t bother to ring.",
         "exampleJa": "彼はわざわざ電話してこなかった。",
         "note": "否定でよく使う。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "bother to do sth",
+        "spokenEnglish": "bother to do something",
+        "displayPron": "BODH-ur tuh doo sum-thing",
+        "displayMeaning": "わざわざ〜する"
       },
       {
         "term": "lug around",
@@ -75,7 +86,11 @@ window.LESSONS = [
         "example": "I hate lugging this laptop around.",
         "exampleJa": "このノートパソコンを持ち歩くのは嫌だ。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "lug sth around",
+        "spokenEnglish": "lug something around",
+        "displayPron": "lug sum-thing uh-ROWND",
+        "displayMeaning": "〜（特に重い物）を持ち歩く"
       },
       {
         "term": "trolley",
@@ -85,7 +100,10 @@ window.LESSONS = [
         "example": "Grab a trolley.",
         "exampleJa": "買い物カートを取って。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a trolley",
+        "spokenEnglish": "a trolley",
+        "displayPron": "uh TROL-ee"
       },
       {
         "term": "cling film",
@@ -95,7 +113,10 @@ window.LESSONS = [
         "example": "Cover it with cling film.",
         "exampleJa": "それを食品用ラップで覆って。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "cling film",
+        "spokenEnglish": "cling film",
+        "displayPron": "KLING film"
       },
       {
         "term": "aisle",
@@ -105,7 +126,10 @@ window.LESSONS = [
         "example": "It’s in the next aisle.",
         "exampleJa": "隣の通路にあるよ。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "an aisle",
+        "spokenEnglish": "an aisle",
+        "displayPron": "uhn IGHL"
       },
       {
         "term": "for the life of me",
@@ -115,7 +139,10 @@ window.LESSONS = [
         "example": "I can’t for the life of me remember.",
         "exampleJa": "どうしても思い出せない。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "for the life of me",
+        "spokenEnglish": "for the life of me",
+        "displayPron": "fur dhuh LIGHF uhv mee"
       },
       {
         "term": "track down",
@@ -125,7 +152,11 @@ window.LESSONS = [
         "example": "I finally tracked down the receipt.",
         "exampleJa": "ようやく領収書を見つけた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "track sth down",
+        "spokenEnglish": "track something down",
+        "displayPron": "trak sum-thing DOWN",
+        "displayMeaning": "〜を探し出す"
       },
       {
         "term": "flimsy",
@@ -135,7 +166,10 @@ window.LESSONS = [
         "example": "The shelf looks flimsy.",
         "exampleJa": "その棚は頼りなさそうだ。",
         "note": "",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "flimsy",
+        "spokenEnglish": "flimsy",
+        "displayPron": "FLIM-zee"
       },
       {
         "term": "give way",
@@ -145,7 +179,10 @@ window.LESSONS = [
         "example": "The chair gave way.",
         "exampleJa": "椅子が壊れた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "give way",
+        "spokenEnglish": "give way",
+        "displayPron": "giv WAY"
       },
       {
         "term": "pavement",
@@ -155,7 +192,10 @@ window.LESSONS = [
         "example": "Don’t cycle on the pavement.",
         "exampleJa": "歩道で自転車に乗らないで。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a pavement",
+        "spokenEnglish": "a pavement",
+        "displayPron": "uh PAYV-muhnt"
       },
       {
         "term": "make a point of doing",
@@ -165,7 +205,11 @@ window.LESSONS = [
         "example": "I make a point of checking the dates.",
         "exampleJa": "日付は必ず確認するようにしている。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "make a point of doing sth",
+        "spokenEnglish": "make a point of doing something",
+        "displayPron": "mayk uh POYNT uhv doo-ing sum-thing",
+        "displayMeaning": "意識して必ず〜する"
       }
     ],
     "exercises": [
@@ -201,6 +245,21 @@ window.LESSONS = [
         "ja": "毎朝必ず天気予報を見るようにしている。",
         "en": "I make a point of checking the weather forecast every morning."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      4,
+      3,
+      5,
+      7,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12
     ]
   },
   {
@@ -249,7 +308,10 @@ window.LESSONS = [
         "example": "I missed my connection in London.",
         "exampleJa": "ロンドンで乗り継ぎに間に合わなかった。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "miss one's connection",
+        "spokenEnglish": "miss one's connection",
+        "displayPron": "mis wunz kuh-NEK-shuhn"
       },
       {
         "term": "signal failure",
@@ -259,7 +321,10 @@ window.LESSONS = [
         "example": "The delay was caused by a signal failure.",
         "exampleJa": "信号設備の故障が遅延の原因だった。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a signal failure",
+        "spokenEnglish": "a signal failure",
+        "displayPron": "uh SIG-nuhl FAYL-yur"
       },
       {
         "term": "departure board",
@@ -269,7 +334,10 @@ window.LESSONS = [
         "example": "Check the departure board for your platform.",
         "exampleJa": "発車案内板でホームを確認して。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a departure board",
+        "spokenEnglish": "a departure board",
+        "displayPron": "uh di-PAR-chur BORD"
       },
       {
         "term": "take a detour",
@@ -279,7 +347,10 @@ window.LESSONS = [
         "example": "We had to take a detour around the roadworks.",
         "exampleJa": "道路工事を避けて遠回りした。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "take a detour",
+        "spokenEnglish": "take a detour",
+        "displayPron": "tayk uh DEE-tor"
       },
       {
         "term": "give up on",
@@ -289,7 +360,11 @@ window.LESSONS = [
         "example": "Don't give up on your plans just yet.",
         "exampleJa": "まだ計画を諦めないで。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "give up on sth",
+        "spokenEnglish": "give up on something",
+        "displayPron": "giv UP on sum-thing",
+        "displayMeaning": "〜を諦める"
       },
       {
         "term": "squeeze onto",
@@ -299,7 +374,11 @@ window.LESSONS = [
         "example": "We squeezed onto the last bus.",
         "exampleJa": "最終バスになんとか乗り込んだ。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "squeeze onto sth",
+        "spokenEnglish": "squeeze onto something",
+        "displayPron": "skweez ON-too sum-thing",
+        "displayMeaning": "〜になんとか乗り込む"
       },
       {
         "term": "in hindsight",
@@ -309,7 +388,10 @@ window.LESSONS = [
         "example": "In hindsight, buying it was a mistake.",
         "exampleJa": "今思えば、それを買ったのは間違いだった。",
         "note": "「あと知恵で」の意味。",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "in hindsight",
+        "spokenEnglish": "in hindsight",
+        "displayPron": "in HIGHND-sight"
       },
       {
         "term": "with a few minutes to spare",
@@ -319,7 +401,10 @@ window.LESSONS = [
         "example": "We got to the cinema with a few minutes to spare.",
         "exampleJa": "映画館に数分の余裕をもって着いた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "with a few minutes to spare",
+        "spokenEnglish": "with a few minutes to spare",
+        "displayPron": "widh uh fyoo MIN-its tuh SPAIR"
       }
     ],
     "exercises": [
@@ -343,6 +428,16 @@ window.LESSONS = [
         "ja": "まだその夢を諦めないで。",
         "en": "Don't give up on that dream just yet."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -391,7 +486,10 @@ window.LESSONS = [
         "example": "The holiday offered a welcome respite from work.",
         "exampleJa": "休暇は仕事からのありがたい息抜きになった。",
         "note": "",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "a respite",
+        "spokenEnglish": "a respite",
+        "displayPron": "uh RES-pight"
       },
       {
         "term": "window seat",
@@ -401,7 +499,10 @@ window.LESSONS = [
         "example": "Could we have a window seat, please?",
         "exampleJa": "窓際の席をお願いできますか？",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a window seat",
+        "spokenEnglish": "a window seat",
+        "displayPron": "uh WIN-doh SEET"
       },
       {
         "term": "eat in",
@@ -411,7 +512,10 @@ window.LESSONS = [
         "example": "Are you eating in or taking away?",
         "exampleJa": "店内で召し上がりますか、持ち帰りですか？",
         "note": "英国でよく聞く店員の質問。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "eat in",
+        "spokenEnglish": "eat in",
+        "displayPron": "eet IN"
       },
       {
         "term": "a little dollop of",
@@ -421,7 +525,11 @@ window.LESSONS = [
         "example": "Add a little dollop of yoghurt.",
         "exampleJa": "ヨーグルトを少しこんもりとのせて。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a little dollop of sth",
+        "spokenEnglish": "a little dollop of something",
+        "displayPron": "uh LIT-uhl DOL-uhp uhv sum-thing",
+        "displayMeaning": "少しこんもりとした〜"
       },
       {
         "term": "wipe down",
@@ -431,7 +539,11 @@ window.LESSONS = [
         "example": "Wipe down the counter after cooking.",
         "exampleJa": "料理の後は調理台を拭いて。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "wipe sth down",
+        "spokenEnglish": "wipe something down",
+        "displayPron": "wighp sum-thing DOWN",
+        "displayMeaning": "〜の表面を拭き取る"
       },
       {
         "term": "get on with",
@@ -441,7 +553,11 @@ window.LESSONS = [
         "example": "I need to get on with my marking.",
         "exampleJa": "採点を進めなきゃ。",
         "note": "get on with someone は「人とうまくやる」。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "get on with sth",
+        "spokenEnglish": "get on with something",
+        "displayPron": "get ON widh sum-thing",
+        "displayMeaning": "〜（仕事など）を進める"
       },
       {
         "term": "lose track of time",
@@ -451,7 +567,10 @@ window.LESSONS = [
         "example": "I lose track of time when I'm reading.",
         "exampleJa": "読書をしていると時間を忘れる。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "lose track of time",
+        "spokenEnglish": "lose track of time",
+        "displayPron": "looz trak uhv TIGHM"
       },
       {
         "term": "fill up",
@@ -461,7 +580,10 @@ window.LESSONS = [
         "example": "The car park fills up quickly.",
         "exampleJa": "駐車場はすぐにいっぱいになる。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "fill up",
+        "spokenEnglish": "fill up",
+        "displayPron": "fil UP"
       }
     ],
     "exercises": [
@@ -485,6 +607,16 @@ window.LESSONS = [
         "ja": "報告書を進めないと。",
         "en": "I need to get on with the report."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -533,7 +665,11 @@ window.LESSONS = [
         "example": "Can I try these trousers on?",
         "exampleJa": "このズボンを試着してもいいですか？",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "try sth on",
+        "spokenEnglish": "try something on",
+        "displayPron": "trigh sum-thing ON",
+        "displayMeaning": "〜を試着する"
       },
       {
         "term": "attire",
@@ -543,7 +679,10 @@ window.LESSONS = [
         "example": "Smart attire is required for the event.",
         "exampleJa": "イベントにはきちんとした服装が求められる。",
         "note": "clothes よりフォーマル。場に応じた服装を指す。",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "attire",
+        "spokenEnglish": "attire",
+        "displayPron": "uh-TIGH-ur"
       },
       {
         "term": "scratchy",
@@ -553,7 +692,10 @@ window.LESSONS = [
         "example": "This scarf feels scratchy.",
         "exampleJa": "このマフラーはチクチクする。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "scratchy",
+        "spokenEnglish": "scratchy",
+        "displayPron": "SKRATCH-ee"
       },
       {
         "term": "lining",
@@ -563,7 +705,10 @@ window.LESSONS = [
         "example": "The coat has a warm lining.",
         "exampleJa": "そのコートには暖かい裏地がついている。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a lining",
+        "spokenEnglish": "a lining",
+        "displayPron": "uh LIGH-ning"
       },
       {
         "term": "come in",
@@ -573,7 +718,11 @@ window.LESSONS = [
         "example": "Does this come in black?",
         "exampleJa": "これは黒もありますか？",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "come in sth",
+        "spokenEnglish": "come in something",
+        "displayPron": "kum IN sum-thing",
+        "displayMeaning": "（商品に）〜の種類がある"
       },
       {
         "term": "fitting room",
@@ -583,7 +732,10 @@ window.LESSONS = [
         "example": "The fitting rooms are upstairs.",
         "exampleJa": "試着室は上の階です。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a fitting room",
+        "spokenEnglish": "a fitting room",
+        "displayPron": "uh FIT-ing ROOM"
       },
       {
         "term": "a bit on the long side",
@@ -593,7 +745,10 @@ window.LESSONS = [
         "example": "The skirt's a bit on the long side.",
         "exampleJa": "そのスカートは少々長めだね。",
         "note": "long の代わりに short, pricey 等も使える。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a bit on the long side",
+        "spokenEnglish": "a bit on the long side",
+        "displayPron": "uh bit on dhuh long SIGHD"
       },
       {
         "term": "sleep on it",
@@ -603,7 +758,10 @@ window.LESSONS = [
         "example": "Let's sleep on it before deciding.",
         "exampleJa": "決める前に一晩考えよう。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "sleep on it",
+        "spokenEnglish": "sleep on it",
+        "displayPron": "sleep ON it"
       },
       {
         "term": "put something back",
@@ -613,7 +771,11 @@ window.LESSONS = [
         "example": "Put the shoes back on the shelf.",
         "exampleJa": "靴を棚に戻して。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "put sth back",
+        "spokenEnglish": "put something back",
+        "displayPron": "puut sum-thing BAK",
+        "displayMeaning": "〜を元の場所に戻す"
       }
     ],
     "exercises": [
@@ -637,6 +799,17 @@ window.LESSONS = [
         "ja": "本を元の棚に戻してくれる？",
         "en": "Could you put the book back on the shelf?"
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
     ]
   },
   {
@@ -685,7 +858,10 @@ window.LESSONS = [
         "example": "I feel lethargic after a heavy lunch.",
         "exampleJa": "昼食をたくさん食べると体がだるくなる。",
         "note": "tiredよりも活力が出ない状態を表す。",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "lethargic",
+        "spokenEnglish": "lethargic",
+        "displayPron": "luh-THAR-jik"
       },
       {
         "term": "snooze button",
@@ -695,7 +871,10 @@ window.LESSONS = [
         "example": "Don't hit the snooze button again.",
         "exampleJa": "もうスヌーズボタンを押さないで。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a snooze button",
+        "spokenEnglish": "a snooze button",
+        "displayPron": "uh SNOOZ BUT-uhn"
       },
       {
         "term": "drag oneself out of bed",
@@ -705,7 +884,10 @@ window.LESSONS = [
         "example": "I dragged myself out of bed at six.",
         "exampleJa": "6時にやっとの思いで起きた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "drag oneself out of bed",
+        "spokenEnglish": "drag oneself out of bed",
+        "displayPron": "drag wun-SELF owt uhv BED"
       },
       {
         "term": "run out of",
@@ -715,7 +897,11 @@ window.LESSONS = [
         "example": "We've run out of washing-up liquid.",
         "exampleJa": "食器用洗剤を切らしてしまった。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "run out of sth",
+        "spokenEnglish": "run out of something",
+        "displayPron": "run OWT uhv sum-thing",
+        "displayMeaning": "〜を切らす"
       },
       {
         "term": "bedside table",
@@ -725,7 +911,10 @@ window.LESSONS = [
         "example": "Leave the lamp on the bedside table.",
         "exampleJa": "ランプはベッド脇のテーブルに置いておいて。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a bedside table",
+        "spokenEnglish": "a bedside table",
+        "displayPron": "uh BED-sighd TAY-buhl"
       },
       {
         "term": "make do with",
@@ -735,7 +924,11 @@ window.LESSONS = [
         "example": "We'll make do with paper plates.",
         "exampleJa": "紙皿で間に合わせよう。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "make do with sth",
+        "spokenEnglish": "make do with something",
+        "displayPron": "mayk DOO widh sum-thing",
+        "displayMeaning": "〜で間に合わせる"
       },
       {
         "term": "grab a bite",
@@ -745,7 +938,10 @@ window.LESSONS = [
         "example": "Fancy grabbing a bite before the film?",
         "exampleJa": "映画の前に何か軽く食べない？",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "grab a bite",
+        "spokenEnglish": "grab a bite",
+        "displayPron": "grab uh BIGHT"
       },
       {
         "term": "head out",
@@ -755,7 +951,10 @@ window.LESSONS = [
         "example": "I'm heading out in ten minutes.",
         "exampleJa": "あと10分で出かけるよ。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "head out",
+        "spokenEnglish": "head out",
+        "displayPron": "hed OWT"
       }
     ],
     "exercises": [
@@ -779,6 +978,16 @@ window.LESSONS = [
         "ja": "出かける前に窓を閉めてね。",
         "en": "Close the windows before you head out."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -827,7 +1036,11 @@ window.LESSONS = [
         "example": "Have a go at making the bread yourself.",
         "exampleJa": "自分でパンを作ってみて。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "have a go at doing sth",
+        "spokenEnglish": "have a go at doing something",
+        "displayPron": "hav uh GOH at doo-ing sum-thing",
+        "displayMeaning": "〜を試しにやってみる"
       },
       {
         "term": "adept",
@@ -837,7 +1050,10 @@ window.LESSONS = [
         "example": "She's adept at fixing old radios.",
         "exampleJa": "彼女は古いラジオを修理するのが得意だ。",
         "note": "adept at + 名詞・動名詞。",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "adept",
+        "spokenEnglish": "adept",
+        "displayPron": "uh-DEPT"
       },
       {
         "term": "screwdriver",
@@ -847,7 +1063,10 @@ window.LESSONS = [
         "example": "Pass me the screwdriver, please.",
         "exampleJa": "ドライバーを渡して。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a screwdriver",
+        "spokenEnglish": "a screwdriver",
+        "displayPron": "uh SKROO-drigh-vur"
       },
       {
         "term": "come loose",
@@ -857,7 +1076,10 @@ window.LESSONS = [
         "example": "A button has come loose on my coat.",
         "exampleJa": "コートのボタンが一つ緩んできた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "come loose",
+        "spokenEnglish": "come loose",
+        "displayPron": "kum LOOS"
       },
       {
         "term": "wall plug",
@@ -867,7 +1089,10 @@ window.LESSONS = [
         "example": "Use a wall plug to secure the screw.",
         "exampleJa": "ネジを固定するために壁用プラグを使って。",
         "note": "壁の素材に合ったものを選ぶ。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a wall plug",
+        "spokenEnglish": "a wall plug",
+        "displayPron": "uh WAWL PLUG"
       },
       {
         "term": "tighten up",
@@ -877,7 +1102,11 @@ window.LESSONS = [
         "example": "Tighten up the bolts on the chair.",
         "exampleJa": "椅子のボルトを締め直して。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "tighten sth up",
+        "spokenEnglish": "tighten something up",
+        "displayPron": "TIGH-tuhn sum-thing UP",
+        "displayMeaning": "〜を締め直す、きつく締める"
       },
       {
         "term": "line something up",
@@ -887,7 +1116,11 @@ window.LESSONS = [
         "example": "Line the holes up before inserting the screws.",
         "exampleJa": "ネジを入れる前に穴の位置を揃えて。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "line sth up",
+        "spokenEnglish": "line something up",
+        "displayPron": "lighn sum-thing UP",
+        "displayMeaning": "〜の位置を揃える"
       },
       {
         "term": "as good as new",
@@ -897,7 +1130,10 @@ window.LESSONS = [
         "example": "After the repair, the bike was as good as new.",
         "exampleJa": "修理後、自転車は新品同様だった。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "as good as new",
+        "spokenEnglish": "as good as new",
+        "displayPron": "az guud az NYOO"
       }
     ],
     "exercises": [
@@ -921,6 +1157,16 @@ window.LESSONS = [
         "ja": "洗ったら靴は新品同様になった。",
         "en": "After I washed them, the shoes were as good as new."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -969,7 +1215,10 @@ window.LESSONS = [
         "example": "I'll put a wash on before dinner.",
         "exampleJa": "夕食の前に洗濯機を回すね。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "put a wash on",
+        "spokenEnglish": "put a wash on",
+        "displayPron": "puut uh wosh ON"
       },
       {
         "term": "meticulous",
@@ -979,7 +1228,10 @@ window.LESSONS = [
         "example": "She's meticulous about labelling her files.",
         "exampleJa": "彼女はファイルにラベルを付けるのにとても几帳面だ。",
         "note": "",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "meticulous",
+        "spokenEnglish": "meticulous",
+        "displayPron": "muh-TIK-yuh-luhs"
       },
       {
         "term": "detergent drawer",
@@ -989,7 +1241,10 @@ window.LESSONS = [
         "example": "Rinse the detergent drawer every so often.",
         "exampleJa": "時々洗剤投入口をすすいで。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a detergent drawer",
+        "spokenEnglish": "a detergent drawer",
+        "displayPron": "uh di-TUR-juhnt DROR"
       },
       {
         "term": "shake something out",
@@ -999,7 +1254,11 @@ window.LESSONS = [
         "example": "Shake the towel out before hanging it up.",
         "exampleJa": "タオルは干す前に振って広げて。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "shake sth out",
+        "spokenEnglish": "shake something out",
+        "displayPron": "shayk sum-thing OWT",
+        "displayMeaning": "〜を振って中の物などを落とす"
       },
       {
         "term": "clothes airer",
@@ -1009,7 +1268,10 @@ window.LESSONS = [
         "example": "Put the socks on the clothes airer.",
         "exampleJa": "靴下を物干し台に掛けて。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a clothes airer",
+        "spokenEnglish": "a clothes airer",
+        "displayPron": "uh klohdhz AIR-ur"
       },
       {
         "term": "creased",
@@ -1019,7 +1281,10 @@ window.LESSONS = [
         "example": "My trousers are really creased.",
         "exampleJa": "ズボンがすごくしわになっている。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "creased",
+        "spokenEnglish": "creased",
+        "displayPron": "KREEST"
       },
       {
         "term": "check the pockets",
@@ -1029,7 +1294,10 @@ window.LESSONS = [
         "example": "Always check the pockets before washing jeans.",
         "exampleJa": "ジーンズを洗う前にポケットを必ず確認して。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "check the pockets",
+        "spokenEnglish": "check the pockets",
+        "displayPron": "chek dhuh POK-its"
       },
       {
         "term": "shrink",
@@ -1039,7 +1307,10 @@ window.LESSONS = [
         "example": "Wool can shrink in hot water.",
         "exampleJa": "ウールはお湯で縮むことがある。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "shrink",
+        "spokenEnglish": "shrink",
+        "displayPron": "SHRINGK"
       }
     ],
     "exercises": [
@@ -1063,6 +1334,16 @@ window.LESSONS = [
         "ja": "彼は領収書の整理にとても几帳面だ。",
         "en": "He's meticulous about organising his receipts."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -1111,7 +1392,10 @@ window.LESSONS = [
         "example": "We can leave once the rain lets up.",
         "exampleJa": "雨が弱まったら出かけよう。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "let up",
+        "spokenEnglish": "let up",
+        "displayPron": "let UP"
       },
       {
         "term": "a nip in the air",
@@ -1121,7 +1405,10 @@ window.LESSONS = [
         "example": "There's a nip in the air this evening.",
         "exampleJa": "今晩は少し肌寒いね。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a nip in the air",
+        "spokenEnglish": "a nip in the air",
+        "displayPron": "uh nip in dhi AIR"
       },
       {
         "term": "waterproof jacket",
@@ -1131,7 +1418,10 @@ window.LESSONS = [
         "example": "Bring a waterproof jacket on the hike.",
         "exampleJa": "ハイキングには防水ジャケットを持ってきて。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a waterproof jacket",
+        "spokenEnglish": "a waterproof jacket",
+        "displayPron": "uh WAW-tur-proof JAK-it"
       },
       {
         "term": "pristine",
@@ -1141,7 +1431,10 @@ window.LESSONS = [
         "example": "The beach was still in pristine condition.",
         "exampleJa": "その浜辺はまだ手つかずの状態だった。",
         "note": "",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "pristine",
+        "spokenEnglish": "pristine",
+        "displayPron": "PRIS-teen"
       },
       {
         "term": "spit",
@@ -1151,7 +1444,10 @@ window.LESSONS = [
         "example": "It's just starting to spit.",
         "exampleJa": "ちょうど雨がぽつぽつ降り始めた。",
         "note": "it is spitting は英国の口語表現。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "spit",
+        "spokenEnglish": "spit",
+        "displayPron": "SPIT"
       },
       {
         "term": "pass over",
@@ -1161,7 +1457,10 @@ window.LESSONS = [
         "example": "Wait until the storm passes over.",
         "exampleJa": "嵐が通り過ぎるまで待って。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "pass over",
+        "spokenEnglish": "pass over",
+        "displayPron": "pahs OH-vur"
       },
       {
         "term": "scenic route",
@@ -1171,7 +1470,10 @@ window.LESSONS = [
         "example": "We took the scenic route along the coast.",
         "exampleJa": "海岸沿いの景色のよい道を通った。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a scenic route",
+        "spokenEnglish": "a scenic route",
+        "displayPron": "uh SEE-nik ROOT"
       },
       {
         "term": "clock up",
@@ -1181,7 +1483,11 @@ window.LESSONS = [
         "example": "I've clocked up ten kilometres today.",
         "exampleJa": "今日は10キロ歩いた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "clock sth up",
+        "spokenEnglish": "clock something up",
+        "displayPron": "klok sum-thing UP",
+        "displayMeaning": "〜（距離・時間など）を積み重ねる"
       }
     ],
     "exercises": [
@@ -1205,6 +1511,16 @@ window.LESSONS = [
         "ja": "今週は50キロも歩いた。",
         "en": "I've clocked up fifty kilometres this week."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -1253,7 +1569,10 @@ window.LESSONS = [
         "example": "I'll pop into the chemist's on my way home.",
         "exampleJa": "帰りに薬局に寄っていくよ。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a chemist's",
+        "spokenEnglish": "a chemist's",
+        "displayPron": "uh KEM-ists"
       },
       {
         "term": "display",
@@ -1263,7 +1582,10 @@ window.LESSONS = [
         "example": "There’s a display of chocolates by the till.",
         "exampleJa": "レジのそばにチョコレートが陳列されている。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a display",
+        "spokenEnglish": "a display",
+        "displayPron": "uh di-SPLAY"
       },
       {
         "term": "aversion",
@@ -1273,7 +1595,10 @@ window.LESSONS = [
         "example": "I've developed an aversion to noisy restaurants.",
         "exampleJa": "騒がしいレストランが苦手になった。",
         "note": "",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "an aversion",
+        "spokenEnglish": "an aversion",
+        "displayPron": "uhn uh-VUR-shuhn"
       },
       {
         "term": "cotton buds",
@@ -1283,7 +1608,10 @@ window.LESSONS = [
         "example": "There's a box of cotton buds in the bathroom.",
         "exampleJa": "洗面所に綿棒が1箱あるよ。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a cotton bud",
+        "spokenEnglish": "a cotton bud",
+        "displayPron": "uh KOT-uhn BUD"
       },
       {
         "term": "mouthwash",
@@ -1293,7 +1621,10 @@ window.LESSONS = [
         "example": "I need to buy some alcohol-free mouthwash.",
         "exampleJa": "アルコールなしのマウスウォッシュを買わないと。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "mouthwash",
+        "spokenEnglish": "mouthwash",
+        "displayPron": "MOWTH-wosh"
       },
       {
         "term": "swap something for something",
@@ -1303,7 +1634,11 @@ window.LESSONS = [
         "example": "Can I swap this mug for a blue one?",
         "exampleJa": "このマグカップを青いものと交換できますか？",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "swap sth for sth",
+        "spokenEnglish": "swap something for something",
+        "displayPron": "SWOP sum-thing fur sum-thing",
+        "displayMeaning": "〜を〜と交換する"
       },
       {
         "term": "travel-sized",
@@ -1313,7 +1648,10 @@ window.LESSONS = [
         "example": "I bought a travel-sized bottle of shampoo.",
         "exampleJa": "旅行用の小さなシャンプーを買った。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "travel-sized",
+        "spokenEnglish": "travel-sized",
+        "displayPron": "TRAV-uhl-sighzd"
       },
       {
         "term": "hand cream",
@@ -1323,7 +1661,10 @@ window.LESSONS = [
         "example": "I keep hand cream in my bag.",
         "exampleJa": "かばんにハンドクリームを入れている。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "hand cream",
+        "spokenEnglish": "hand cream",
+        "displayPron": "HAND kreem"
       }
     ],
     "exercises": [
@@ -1347,6 +1688,16 @@ window.LESSONS = [
         "ja": "私は甘すぎる飲み物が苦手だ。",
         "en": "I've got an aversion to overly sweet drinks."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -1395,7 +1746,11 @@ window.LESSONS = [
         "example": "My laptop died on me during the call.",
         "exampleJa": "通話中にノートパソコンが突然動かなくなった。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "die on sb",
+        "spokenEnglish": "die on somebody",
+        "displayPron": "DIGH on sum-buh-dee",
+        "displayMeaning": "〜の使っている機械が突然動かなくなる"
       },
       {
         "term": "nonchalant",
@@ -1405,7 +1760,10 @@ window.LESSONS = [
         "example": "He seemed remarkably nonchalant about the delay.",
         "exampleJa": "彼は遅延をまるで気にしていないようだった。",
         "note": "",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "nonchalant",
+        "spokenEnglish": "nonchalant",
+        "displayPron": "NON-shuhl-uhnt"
       },
       {
         "term": "charging cable",
@@ -1415,7 +1773,10 @@ window.LESSONS = [
         "example": "Have you seen my charging cable?",
         "exampleJa": "私の充電ケーブルを見なかった？",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a charging cable",
+        "spokenEnglish": "a charging cable",
+        "displayPron": "uh CHAR-jing KAY-buhl"
       },
       {
         "term": "spare socket",
@@ -1425,7 +1786,10 @@ window.LESSONS = [
         "example": "Is there a spare socket near the table?",
         "exampleJa": "テーブルの近くに空いているコンセントはありますか？",
         "note": "英国ではコンセントを socket と呼ぶ。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a spare socket",
+        "spokenEnglish": "a spare socket",
+        "displayPron": "uh spair SOK-it"
       },
       {
         "term": "top up",
@@ -1435,7 +1799,11 @@ window.LESSONS = [
         "example": "I'll top up my phone before we leave.",
         "exampleJa": "出発前に携帯を少し充電しておくね。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "top sth up",
+        "spokenEnglish": "top something up",
+        "displayPron": "top sum-thing UP",
+        "displayMeaning": "〜を補充する、少し充電する"
       },
       {
         "term": "look up",
@@ -1445,7 +1813,11 @@ window.LESSONS = [
         "example": "I need to look up the opening times.",
         "exampleJa": "営業時間を調べなきゃ。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "look sth up",
+        "spokenEnglish": "look something up",
+        "displayPron": "luuk sum-thing UP",
+        "displayMeaning": "〜（情報など）を調べる"
       },
       {
         "term": "switch on",
@@ -1455,7 +1827,11 @@ window.LESSONS = [
         "example": "Switch on the heater when you get in.",
         "exampleJa": "帰ったらヒーターをつけて。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "switch sth on",
+        "spokenEnglish": "switch something on",
+        "displayPron": "swich sum-thing ON",
+        "displayMeaning": "〜のスイッチを入れる、オンにする"
       },
       {
         "term": "power bank",
@@ -1465,7 +1841,10 @@ window.LESSONS = [
         "example": "I always carry a small power bank.",
         "exampleJa": "いつも小型のモバイルバッテリーを持っている。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a power bank",
+        "spokenEnglish": "a power bank",
+        "displayPron": "uh POW-ur bank"
       }
     ],
     "exercises": [
@@ -1489,6 +1868,16 @@ window.LESSONS = [
         "ja": "念のためヒーターをつけておいて。",
         "en": "Switch on the heater just in case."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -1533,7 +1922,10 @@ window.LESSONS = [
         "example": "I'll have a side salad, please.",
         "exampleJa": "付け合わせのサラダをお願いします。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a side salad",
+        "spokenEnglish": "a side salad",
+        "displayPron": "uh sighd SAL-uhd"
       },
       {
         "term": "flag down",
@@ -1543,7 +1935,11 @@ window.LESSONS = [
         "example": "We flagged down a taxi outside the hotel.",
         "exampleJa": "ホテルの外でタクシーを呼び止めた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "flag sb down",
+        "spokenEnglish": "flag somebody down",
+        "displayPron": "flag sum-buh-dee DOWN",
+        "displayMeaning": "手を振るなどして〜を呼び止める"
       },
       {
         "term": "mix-up",
@@ -1553,7 +1949,10 @@ window.LESSONS = [
         "example": "There was a mix-up with the booking.",
         "exampleJa": "予約に行き違いがあった。",
         "note": "動詞は mix up。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a mix-up",
+        "spokenEnglish": "a mix-up",
+        "displayPron": "uh MIKS-up"
       },
       {
         "term": "napkin",
@@ -1563,7 +1962,10 @@ window.LESSONS = [
         "example": "Could I have another napkin?",
         "exampleJa": "ナプキンをもう一枚いただけますか。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a napkin",
+        "spokenEnglish": "a napkin",
+        "displayPron": "uh NAP-kin"
       },
       {
         "term": "on the house",
@@ -1573,7 +1975,10 @@ window.LESSONS = [
         "example": "The coffees are on the house.",
         "exampleJa": "コーヒーはサービスです。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "on the house",
+        "spokenEnglish": "on the house",
+        "displayPron": "on dhuh HOWS"
       },
       {
         "term": "placate",
@@ -1583,7 +1988,11 @@ window.LESSONS = [
         "example": "They offered a refund to placate the customer.",
         "exampleJa": "客の不満をなだめるために返金を申し出た。",
         "note": "単に calm よりも、相手の不満を和らげるために何かをする感じ。米語では PLAY-kayt が一般的。",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "placate sb",
+        "spokenEnglish": "placate somebody",
+        "displayPron": "pluh-KAYT sum-buh-dee",
+        "displayMeaning": "〜をなだめる"
       },
       {
         "term": "split the bill",
@@ -1593,7 +2002,10 @@ window.LESSONS = [
         "example": "Shall we split the bill three ways?",
         "exampleJa": "3人で割り勘にしない？",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "split the bill",
+        "spokenEnglish": "split the bill",
+        "displayPron": "split dhuh BIL"
       },
       {
         "term": "tip",
@@ -1603,7 +2015,10 @@ window.LESSONS = [
         "example": "We left a generous tip.",
         "exampleJa": "私たちは多めのチップを置いていった。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a tip",
+        "spokenEnglish": "a tip",
+        "displayPron": "uh TIP"
       }
     ],
     "exercises": [
@@ -1627,6 +2042,16 @@ window.LESSONS = [
         "ja": "4人で割り勘にしてもいい？",
         "en": "Can we split the bill four ways?"
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -1671,7 +2096,10 @@ window.LESSONS = [
         "example": "Put the lid back on the saucepan.",
         "exampleJa": "鍋にふたを戻して。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a lid",
+        "spokenEnglish": "a lid",
+        "displayPron": "uh LID"
       },
       {
         "term": "receipt",
@@ -1681,7 +2109,10 @@ window.LESSONS = [
         "example": "Keep your receipt in case you need it.",
         "exampleJa": "必要になるかもしれないからレシートを取っておいて。",
         "note": "p は発音しない。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a receipt",
+        "spokenEnglish": "a receipt",
+        "displayPron": "uh ri-SEET"
       },
       {
         "term": "replacement",
@@ -1691,7 +2122,10 @@ window.LESSONS = [
         "example": "They sent me a replacement charger.",
         "exampleJa": "交換用の充電器を送ってくれた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a replacement",
+        "spokenEnglish": "a replacement",
+        "displayPron": "uh ri-PLAYS-muhnt"
       },
       {
         "term": "full refund",
@@ -1701,7 +2135,10 @@ window.LESSONS = [
         "example": "I'd like a full refund, please.",
         "exampleJa": "全額返金をお願いします。",
         "note": "refund は名詞の場合、第1音節に強勢。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a full refund",
+        "spokenEnglish": "a full refund",
+        "displayPron": "uh fuul REE-fund"
       },
       {
         "term": "check with",
@@ -1711,7 +2148,11 @@ window.LESSONS = [
         "example": "I'll check with the receptionist.",
         "exampleJa": "受付の人に確認するね。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "check with sb",
+        "spokenEnglish": "check with somebody",
+        "displayPron": "CHEK widh sum-buh-dee",
+        "displayMeaning": "〜に確認を取る"
       },
       {
         "term": "tenacious",
@@ -1721,7 +2162,10 @@ window.LESSONS = [
         "example": "She's a tenacious negotiator.",
         "exampleJa": "彼女は粘り強い交渉者だ。",
         "note": "",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "tenacious",
+        "spokenEnglish": "tenacious",
+        "displayPron": "tuh-NAY-shuhs"
       },
       {
         "term": "sort out",
@@ -1731,7 +2175,11 @@ window.LESSONS = [
         "example": "Can we sort out the paperwork tomorrow?",
         "exampleJa": "明日、書類関係を片付けようか。",
         "note": "代名詞は sort it out のように間に置く。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "sort sth out",
+        "spokenEnglish": "sort something out",
+        "displayPron": "sort sum-thing OWT",
+        "displayMeaning": "〜（問題など）を解決する、整理する"
       },
       {
         "term": "queue",
@@ -1741,7 +2189,10 @@ window.LESSONS = [
         "example": "There's a huge queue at the counter.",
         "exampleJa": "カウンターに長い列ができている。",
         "note": "英では queue、米では line が一般的。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a queue",
+        "spokenEnglish": "a queue",
+        "displayPron": "uh KYOO"
       }
     ],
     "exercises": [
@@ -1765,6 +2216,16 @@ window.LESSONS = [
         "ja": "明日、その問題を解決しよう。",
         "en": "Let's sort that problem out tomorrow."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -1809,7 +2270,10 @@ window.LESSONS = [
         "example": "My sister's an avid swimmer.",
         "exampleJa": "姉は水泳が大好きだ。",
         "note": "",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "avid",
+        "spokenEnglish": "avid",
+        "displayPron": "AV-id"
       },
       {
         "term": "padlock",
@@ -1819,7 +2283,10 @@ window.LESSONS = [
         "example": "Use a padlock to secure your locker.",
         "exampleJa": "南京錠でロッカーに鍵をかけてください。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a padlock",
+        "spokenEnglish": "a padlock",
+        "displayPron": "uh PAD-lok"
       },
       {
         "term": "treadmill",
@@ -1829,7 +2296,10 @@ window.LESSONS = [
         "example": "I walked on the treadmill for twenty minutes.",
         "exampleJa": "ランニングマシンで20分歩いた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a treadmill",
+        "spokenEnglish": "a treadmill",
+        "displayPron": "uh TRED-mil"
       },
       {
         "term": "warm up",
@@ -1839,7 +2309,10 @@ window.LESSONS = [
         "example": "Warm up before you go for a run.",
         "exampleJa": "走りに行く前に準備運動をして。",
         "note": "名詞は warm-up。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "warm up",
+        "spokenEnglish": "warm up",
+        "displayPron": "worm UP"
       },
       {
         "term": "dumbbell",
@@ -1849,7 +2322,10 @@ window.LESSONS = [
         "example": "Pick up the lighter dumbbells.",
         "exampleJa": "軽い方のダンベルを手に取って。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a dumbbell",
+        "spokenEnglish": "a dumbbell",
+        "displayPron": "uh DUM-bel"
       },
       {
         "term": "overdo it",
@@ -1859,7 +2335,10 @@ window.LESSONS = [
         "example": "Don't overdo it on your first day.",
         "exampleJa": "初日は無理しないでね。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "overdo it",
+        "spokenEnglish": "overdo it",
+        "displayPron": "oh-vur-DOO it"
       },
       {
         "term": "cool-down",
@@ -1869,7 +2348,10 @@ window.LESSONS = [
         "example": "Include a short cool-down at the end.",
         "exampleJa": "最後に短い整理運動を入れて。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a cool-down",
+        "spokenEnglish": "a cool-down",
+        "displayPron": "uh KOOL-down"
       },
       {
         "term": "changing room",
@@ -1879,7 +2361,10 @@ window.LESSONS = [
         "example": "The changing rooms are upstairs.",
         "exampleJa": "更衣室は上の階にあります。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a changing room",
+        "spokenEnglish": "a changing room",
+        "displayPron": "uh CHAYN-jing room"
       }
     ],
     "exercises": [
@@ -1903,6 +2388,16 @@ window.LESSONS = [
         "ja": "彼は熱心な読書家だ。",
         "en": "He's an avid reader."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -1947,7 +2442,10 @@ window.LESSONS = [
         "example": "Is it available in paperback yet?",
         "exampleJa": "ペーパーバック版はもう出ていますか。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a paperback",
+        "spokenEnglish": "a paperback",
+        "displayPron": "uh PAY-pur-bak"
       },
       {
         "term": "entice",
@@ -1957,7 +2455,11 @@ window.LESSONS = [
         "example": "The smell enticed us into the bakery.",
         "exampleJa": "いい匂いに誘われてパン屋に入った。",
         "note": "",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "entice sb",
+        "spokenEnglish": "entice somebody",
+        "displayPron": "in-TIGHS sum-buh-dee",
+        "displayMeaning": "〜を引きつける、誘う"
       },
       {
         "term": "get into",
@@ -1967,7 +2469,11 @@ window.LESSONS = [
         "example": "I've recently got into gardening.",
         "exampleJa": "最近ガーデニングに夢中になっている。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "get into sth",
+        "spokenEnglish": "get into something",
+        "displayPron": "get IN-too sum-thing",
+        "displayMeaning": "〜に興味を持ち始める、夢中になる"
       },
       {
         "term": "spine",
@@ -1977,7 +2483,10 @@ window.LESSONS = [
         "example": "The title is printed on the spine.",
         "exampleJa": "背表紙にタイトルが印刷されている。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a spine",
+        "spokenEnglish": "a spine",
+        "displayPron": "uh SPIGHN"
       },
       {
         "term": "bookmark",
@@ -1987,7 +2496,10 @@ window.LESSONS = [
         "example": "I use an old ticket as a bookmark.",
         "exampleJa": "古い切符をしおり代わりにしている。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a bookmark",
+        "spokenEnglish": "a bookmark",
+        "displayPron": "uh BUUK-mark"
       },
       {
         "term": "order in",
@@ -1997,7 +2509,11 @@ window.LESSONS = [
         "example": "We can order that title in for you.",
         "exampleJa": "その本は取り寄せできます。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "order sth in",
+        "spokenEnglish": "order something in",
+        "displayPron": "or-dur sum-thing IN",
+        "displayMeaning": "〜（品物）を取り寄せる"
       },
       {
         "term": "borrow",
@@ -2007,7 +2523,11 @@ window.LESSONS = [
         "example": "Can I borrow your magazine?",
         "exampleJa": "雑誌を借りてもいい？",
         "note": "貸すは lend。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "borrow sth",
+        "spokenEnglish": "borrow something",
+        "displayPron": "BORR-oh sum-thing",
+        "displayMeaning": "〜を借りる"
       },
       {
         "term": "splash out on",
@@ -2017,7 +2537,11 @@ window.LESSONS = [
         "example": "We splashed out on a good meal.",
         "exampleJa": "奮発していい食事をした。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "splash out on sth",
+        "spokenEnglish": "splash out on something",
+        "displayPron": "splash OWT on sum-thing",
+        "displayMeaning": "〜に奮発する"
       }
     ],
     "exercises": [
@@ -2041,6 +2565,16 @@ window.LESSONS = [
         "ja": "この雑誌を一週間借りてもいい？",
         "en": "Can I borrow this magazine for a week?"
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -2085,7 +2619,10 @@ window.LESSONS = [
         "example": "I've booked a viewing for Friday.",
         "exampleJa": "金曜に内見を予約した。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a viewing",
+        "spokenEnglish": "a viewing",
+        "displayPron": "uh VYOO-ing"
       },
       {
         "term": "wardrobe",
@@ -2095,7 +2632,10 @@ window.LESSONS = [
         "example": "There's a built-in wardrobe in the bedroom.",
         "exampleJa": "寝室に備え付けの洋服だんすがある。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a wardrobe",
+        "spokenEnglish": "a wardrobe",
+        "displayPron": "uh WOR-drohb"
       },
       {
         "term": "radiator",
@@ -2105,7 +2645,10 @@ window.LESSONS = [
         "example": "The radiator isn't heating up.",
         "exampleJa": "暖房器具が温まらない。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a radiator",
+        "spokenEnglish": "a radiator",
+        "displayPron": "uh RAY-dee-ay-tur"
       },
       {
         "term": "water pressure",
@@ -2115,7 +2658,10 @@ window.LESSONS = [
         "example": "The water pressure is rather low.",
         "exampleJa": "水圧がかなり弱い。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "water pressure",
+        "spokenEnglish": "water pressure",
+        "displayPron": "WAW-tur PRESH-ur"
       },
       {
         "term": "do up",
@@ -2125,7 +2671,11 @@ window.LESSONS = [
         "example": "We're doing up the spare room.",
         "exampleJa": "空いている部屋を改装している。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "do sth up",
+        "spokenEnglish": "do something up",
+        "displayPron": "doo sum-thing UP",
+        "displayMeaning": "〜（建物など）を改装する"
       },
       {
         "term": "lucrative",
@@ -2135,7 +2685,10 @@ window.LESSONS = [
         "example": "It's a lucrative side business.",
         "exampleJa": "もうかる副業だ。",
         "note": "",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "lucrative",
+        "spokenEnglish": "lucrative",
+        "displayPron": "LOO-kruh-tiv"
       },
       {
         "term": "deposit",
@@ -2145,7 +2698,10 @@ window.LESSONS = [
         "example": "How much is the deposit?",
         "exampleJa": "保証金はいくらですか。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a deposit",
+        "spokenEnglish": "a deposit",
+        "displayPron": "uh di-POZ-it"
       },
       {
         "term": "keep your options open",
@@ -2155,7 +2711,10 @@ window.LESSONS = [
         "example": "I'm keeping my options open for now.",
         "exampleJa": "今はまだ選択肢を残しておくよ。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "keep your options open",
+        "spokenEnglish": "keep your options open",
+        "displayPron": "keep yor OP-shuhnz OH-puhn"
       }
     ],
     "exercises": [
@@ -2179,6 +2738,16 @@ window.LESSONS = [
         "ja": "まだ選択肢を残しておいた方がいいよ。",
         "en": "You should keep your options open for now."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -2223,7 +2792,10 @@ window.LESSONS = [
         "example": "Use a separate chopping board for raw meat.",
         "exampleJa": "生肉には別のまな板を使って。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a chopping board",
+        "spokenEnglish": "a chopping board",
+        "displayPron": "uh CHOP-ing bord"
       },
       {
         "term": "dice",
@@ -2233,7 +2805,11 @@ window.LESSONS = [
         "example": "Dice the carrots into small cubes.",
         "exampleJa": "ニンジンを小さいさいの目に切って。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "dice sth",
+        "spokenEnglish": "dice something",
+        "displayPron": "DIGHS sum-thing",
+        "displayMeaning": "〜を角切りにする"
       },
       {
         "term": "mayhem",
@@ -2243,7 +2819,10 @@ window.LESSONS = [
         "example": "The delay caused mayhem at the airport.",
         "exampleJa": "遅延で空港が大混乱になった。",
         "note": "",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "mayhem",
+        "spokenEnglish": "mayhem",
+        "displayPron": "MAY-hem"
       },
       {
         "term": "wipe up",
@@ -2253,7 +2832,11 @@ window.LESSONS = [
         "example": "Could you wipe up the spilled milk?",
         "exampleJa": "こぼれた牛乳を拭いてくれる？",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "wipe sth up",
+        "spokenEnglish": "wipe something up",
+        "displayPron": "wighp sum-thing UP",
+        "displayMeaning": "〜を拭き取る"
       },
       {
         "term": "frying pan",
@@ -2263,7 +2846,10 @@ window.LESSONS = [
         "example": "Heat a little oil in a frying pan.",
         "exampleJa": "フライパンに少量の油を熱して。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a frying pan",
+        "spokenEnglish": "a frying pan",
+        "displayPron": "uh FRIGH-ing pan"
       },
       {
         "term": "simmer",
@@ -2273,7 +2859,10 @@ window.LESSONS = [
         "example": "Let the soup simmer for half an hour.",
         "exampleJa": "スープを30分ほど弱火で煮てください。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "simmer",
+        "spokenEnglish": "simmer",
+        "displayPron": "SIM-ur"
       },
       {
         "term": "ladle",
@@ -2283,7 +2872,10 @@ window.LESSONS = [
         "example": "Use a ladle to serve the soup.",
         "exampleJa": "お玉でスープを盛り付けて。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a ladle",
+        "spokenEnglish": "a ladle",
+        "displayPron": "uh LAY-duhl"
       },
       {
         "term": "leftovers",
@@ -2293,7 +2885,10 @@ window.LESSONS = [
         "example": "We'll have the leftovers for lunch.",
         "exampleJa": "昼食は残り物を食べよう。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "leftovers",
+        "spokenEnglish": "leftovers",
+        "displayPron": "LEFT-oh-vurz"
       }
     ],
     "exercises": [
@@ -2317,6 +2912,16 @@ window.LESSONS = [
         "ja": "残り物は明日の昼食にしよう。",
         "en": "Let's have the leftovers for lunch tomorrow."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -2361,7 +2966,10 @@ window.LESSONS = [
         "example": "The plant pot is too small for the roots.",
         "exampleJa": "その植木鉢は根に対して小さ過ぎる。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a plant pot",
+        "spokenEnglish": "a plant pot",
+        "displayPron": "uh PLAHNT pot"
       },
       {
         "term": "impervious",
@@ -2371,7 +2979,10 @@ window.LESSONS = [
         "example": "The outer layer is impervious to moisture.",
         "exampleJa": "外側の層は湿気を通さない。",
         "note": "",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "impervious",
+        "spokenEnglish": "impervious",
+        "displayPron": "im-PUR-vee-uhs"
       },
       {
         "term": "droop",
@@ -2381,7 +2992,10 @@ window.LESSONS = [
         "example": "The flowers drooped in the heat.",
         "exampleJa": "暑さで花がしおれた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "droop",
+        "spokenEnglish": "droop",
+        "displayPron": "DROOP"
       },
       {
         "term": "compost",
@@ -2391,7 +3005,10 @@ window.LESSONS = [
         "example": "Fill the pot with fresh compost.",
         "exampleJa": "鉢に新しい培養土を入れて。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "compost",
+        "spokenEnglish": "compost",
+        "displayPron": "KOM-post"
       },
       {
         "term": "saucer",
@@ -2401,7 +3018,10 @@ window.LESSONS = [
         "example": "Put a saucer under the plant pot.",
         "exampleJa": "植木鉢の下に受け皿を置いて。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a saucer",
+        "spokenEnglish": "a saucer",
+        "displayPron": "uh SAW-sur"
       },
       {
         "term": "repot",
@@ -2411,7 +3031,11 @@ window.LESSONS = [
         "example": "You'll need to repot it in spring.",
         "exampleJa": "春には植え替えが必要だよ。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "repot sth",
+        "spokenEnglish": "repot something",
+        "displayPron": "ree-POT sum-thing",
+        "displayMeaning": "〜を植え替える"
       },
       {
         "term": "windowsill",
@@ -2421,7 +3045,10 @@ window.LESSONS = [
         "example": "Leave the keys on the windowsill.",
         "exampleJa": "窓台に鍵を置いておいて。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a windowsill",
+        "spokenEnglish": "a windowsill",
+        "displayPron": "uh WIN-doh-sil"
       },
       {
         "term": "perk up",
@@ -2431,7 +3058,10 @@ window.LESSONS = [
         "example": "She perked up after a cup of tea.",
         "exampleJa": "紅茶を飲んだら彼女は元気を取り戻した。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "perk up",
+        "spokenEnglish": "perk up",
+        "displayPron": "purk UP"
       }
     ],
     "exercises": [
@@ -2455,6 +3085,16 @@ window.LESSONS = [
         "ja": "散歩に出かけたら元気になった。",
         "en": "I perked up after going for a walk."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -2499,7 +3139,10 @@ window.LESSONS = [
         "example": "I'm squeamish about blood.",
         "exampleJa": "血を見ると気分が悪くなるんだ。",
         "note": "",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "squeamish",
+        "spokenEnglish": "squeamish",
+        "displayPron": "SKWEE-mish"
       },
       {
         "term": "book an appointment",
@@ -2509,7 +3152,10 @@ window.LESSONS = [
         "example": "I'd like to book an appointment with the doctor.",
         "exampleJa": "医師の診察を予約したいです。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "book an appointment",
+        "spokenEnglish": "book an appointment",
+        "displayPron": "buuk uhn uh-POYNT-muhnt"
       },
       {
         "term": "cancellation",
@@ -2519,7 +3165,10 @@ window.LESSONS = [
         "example": "Please ring me if there's a cancellation.",
         "exampleJa": "キャンセルが出たら電話をください。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a cancellation",
+        "spokenEnglish": "a cancellation",
+        "displayPron": "uh kan-suh-LAY-shuhn"
       },
       {
         "term": "waiting room",
@@ -2529,7 +3178,10 @@ window.LESSONS = [
         "example": "I'll be in the waiting room.",
         "exampleJa": "待合室にいるね。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a waiting room",
+        "spokenEnglish": "a waiting room",
+        "displayPron": "uh WAY-ting room"
       },
       {
         "term": "filling",
@@ -2539,7 +3191,10 @@ window.LESSONS = [
         "example": "One of my fillings has come out.",
         "exampleJa": "歯の詰め物が一つ取れてしまった。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a filling",
+        "spokenEnglish": "a filling",
+        "displayPron": "uh FIL-ing"
       },
       {
         "term": "armrest",
@@ -2549,7 +3204,10 @@ window.LESSONS = [
         "example": "The armrest on my chair is loose.",
         "exampleJa": "椅子のひじ掛けがぐらぐらしている。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "an armrest",
+        "spokenEnglish": "an armrest",
+        "displayPron": "uhn ARM-rest"
       },
       {
         "term": "take your mind off",
@@ -2559,7 +3217,11 @@ window.LESSONS = [
         "example": "Let's watch something to take your mind off work.",
         "exampleJa": "仕事を忘れるために何か見よう。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "take your mind off sth",
+        "spokenEnglish": "take your mind off something",
+        "displayPron": "tayk yur MIGHND of sum-thing",
+        "displayMeaning": "〜のことを考えずに済むよう気をそらす"
       },
       {
         "term": "numbness",
@@ -2569,7 +3231,10 @@ window.LESSONS = [
         "example": "The numbness disappeared after a while.",
         "exampleJa": "しばらくするとしびれが消えた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "numbness",
+        "spokenEnglish": "numbness",
+        "displayPron": "NUM-nuhs"
       }
     ],
     "exercises": [
@@ -2593,6 +3258,16 @@ window.LESSONS = [
         "ja": "ちょっと外に出ればそのことを忘れられるかもしれない。",
         "en": "Going outside for a bit might take your mind off it."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -2637,7 +3312,10 @@ window.LESSONS = [
         "example": "My toothbrush is in my toiletry bag.",
         "exampleJa": "歯ブラシは洗面用具入れに入っているよ。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a toiletry bag",
+        "spokenEnglish": "a toiletry bag",
+        "displayPron": "uh TOY-luh-tree bag"
       },
       {
         "term": "overnight bag",
@@ -2647,7 +3325,10 @@ window.LESSONS = [
         "example": "I only need an overnight bag.",
         "exampleJa": "小さな旅行かばんだけあればいい。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "an overnight bag",
+        "spokenEnglish": "an overnight bag",
+        "displayPron": "uhn oh-vur-NIGHT bag"
       },
       {
         "term": "change of scenery",
@@ -2657,7 +3338,10 @@ window.LESSONS = [
         "example": "A change of scenery might do you good.",
         "exampleJa": "環境を変えたら気分がよくなるかもしれないよ。",
         "note": "景色だけでなく、いつもの環境から離れて気分を変える意味。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a change of scenery",
+        "spokenEnglish": "a change of scenery",
+        "displayPron": "uh CHAYNJ uhv SEE-nuh-ree"
       },
       {
         "term": "seafront",
@@ -2667,7 +3351,10 @@ window.LESSONS = [
         "example": "We walked along the seafront.",
         "exampleJa": "海岸通りを歩いた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a seafront",
+        "spokenEnglish": "a seafront",
+        "displayPron": "uh SEE-frunt"
       },
       {
         "term": "roll in",
@@ -2677,7 +3364,10 @@ window.LESSONS = [
         "example": "We watched the fog roll in.",
         "exampleJa": "霧が押し寄せるのを眺めた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "roll in",
+        "spokenEnglish": "roll in",
+        "displayPron": "rohl IN"
       },
       {
         "term": "pamper",
@@ -2687,7 +3377,11 @@ window.LESSONS = [
         "example": "I pampered myself with a long bath.",
         "exampleJa": "ゆっくりお風呂に入って自分をいたわった。",
         "note": "",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "pamper sb",
+        "spokenEnglish": "pamper somebody",
+        "displayPron": "PAM-pur sum-buh-dee",
+        "displayMeaning": "〜を甘やかす、ぜいたくをさせる"
       },
       {
         "term": "lie-in",
@@ -2697,7 +3391,10 @@ window.LESSONS = [
         "example": "I could do with a lie-in.",
         "exampleJa": "ゆっくり朝寝坊したいな。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a lie-in",
+        "spokenEnglish": "a lie-in",
+        "displayPron": "uh LIGH-in"
       },
       {
         "term": "rush off",
@@ -2707,7 +3404,10 @@ window.LESSONS = [
         "example": "Sorry, I've got to rush off.",
         "exampleJa": "ごめん、もう急いで行かないと。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "rush off",
+        "spokenEnglish": "rush off",
+        "displayPron": "rush OF"
       }
     ],
     "exercises": [
@@ -2731,6 +3431,16 @@ window.LESSONS = [
         "ja": "ケイトは次の約束があったので、急いで立ち去らなければならなかった。",
         "en": "Kate had another appointment, so she had to rush off."
       }
+    ],
+    "targetIndices": [
+      2,
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -2775,7 +3485,10 @@ window.LESSONS = [
         "example": "We're having a small get-together at mine.",
         "exampleJa": "うちでちょっとした集まりをするんだ。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a get-together",
+        "spokenEnglish": "a get-together",
+        "displayPron": "uh GET-tuh-gedh-ur"
       },
       {
         "term": "gregarious",
@@ -2785,7 +3498,10 @@ window.LESSONS = [
         "example": "He's naturally gregarious.",
         "exampleJa": "彼は生まれつき社交的だ。",
         "note": "",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "gregarious",
+        "spokenEnglish": "gregarious",
+        "displayPron": "gri-GAIR-ee-uhs"
       },
       {
         "term": "noticeboard",
@@ -2795,7 +3511,10 @@ window.LESSONS = [
         "example": "The opening hours are on the noticeboard.",
         "exampleJa": "営業時間は掲示板に書いてある。",
         "note": "米では bulletin board が一般的。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a noticeboard",
+        "spokenEnglish": "a noticeboard",
+        "displayPron": "uh NOH-tis-bord"
       },
       {
         "term": "stairwell",
@@ -2805,7 +3524,10 @@ window.LESSONS = [
         "example": "Don't leave boxes in the stairwell.",
         "exampleJa": "階段室に箱を置かないでください。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a stairwell",
+        "spokenEnglish": "a stairwell",
+        "displayPron": "uh STAIR-wel"
       },
       {
         "term": "chip in",
@@ -2815,7 +3537,10 @@ window.LESSONS = [
         "example": "Everyone chipped in five pounds.",
         "exampleJa": "全員が5ポンドずつ出し合った。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "chip in",
+        "spokenEnglish": "chip in",
+        "displayPron": "chip IN"
       },
       {
         "term": "put up",
@@ -2825,7 +3550,11 @@ window.LESSONS = [
         "example": "Can you put up a shelf for me?",
         "exampleJa": "棚を一段取り付けてくれる？",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "put sth up",
+        "spokenEnglish": "put something up",
+        "displayPron": "puut sum-thing UP",
+        "displayMeaning": "〜を取り付ける、掲げる"
       },
       {
         "term": "communal area",
@@ -2835,7 +3564,10 @@ window.LESSONS = [
         "example": "Please keep the communal areas tidy.",
         "exampleJa": "共用スペースはきれいに使ってください。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a communal area",
+        "spokenEnglish": "a communal area",
+        "displayPron": "uh KOM-yuh-nuhl AIR-ee-uh"
       },
       {
         "term": "look out for each other",
@@ -2845,7 +3577,10 @@ window.LESSONS = [
         "example": "Neighbours should look out for each other.",
         "exampleJa": "近所の人同士で気遣い合いたいものだ。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "look out for each other",
+        "spokenEnglish": "look out for each other",
+        "displayPron": "luuk OWT fur eech UDH-ur"
       }
     ],
     "exercises": [
@@ -2869,6 +3604,16 @@ window.LESSONS = [
         "ja": "共用スペースに自転車を置かないでください。",
         "en": "Please don't leave bicycles in the communal area."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -2909,7 +3654,11 @@ window.LESSONS = [
         "example": "Could I have a word with you after lunch?",
         "exampleJa": "昼食後、少し話せますか。",
         "note": "短い話を切り出す際の自然な表現。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "have a word with sb",
+        "spokenEnglish": "have a word with somebody",
+        "displayPron": "hav uh WURD widh sum-buh-dee",
+        "displayMeaning": "〜と少し話す"
       },
       {
         "term": "go over",
@@ -2919,7 +3668,11 @@ window.LESSONS = [
         "example": "Let's go over the instructions again.",
         "exampleJa": "もう一度指示を確認しよう。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "go over sth",
+        "spokenEnglish": "go over something",
+        "displayPron": "goh OH-vur sum-thing",
+        "displayMeaning": "〜を確認する、見直す"
       },
       {
         "term": "ring binder",
@@ -2929,7 +3682,10 @@ window.LESSONS = [
         "example": "I keep all the handouts in a ring binder.",
         "exampleJa": "配布資料はすべてリング式ファイルに入れている。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a ring binder",
+        "spokenEnglish": "a ring binder",
+        "displayPron": "uh RING BIGHN-dur"
       },
       {
         "term": "sticky note",
@@ -2939,7 +3695,10 @@ window.LESSONS = [
         "example": "Leave a sticky note on my monitor.",
         "exampleJa": "モニターに付箋を貼っておいて。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a sticky note",
+        "spokenEnglish": "a sticky note",
+        "displayPron": "uh STIK-ee NOHT"
       },
       {
         "term": "jump to conclusions",
@@ -2949,7 +3708,10 @@ window.LESSONS = [
         "example": "Don't jump to conclusions before you've heard both sides.",
         "exampleJa": "双方の話を聞く前に早合点しないで。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "jump to conclusions",
+        "spokenEnglish": "jump to conclusions",
+        "displayPron": "jump tuh kuhn-KLOO-zhuhnz"
       },
       {
         "term": "pedantic",
@@ -2959,7 +3721,10 @@ window.LESSONS = [
         "example": "I know this sounds pedantic, but the date matters.",
         "exampleJa": "細かく聞こえるかもしれないけれど、日付は重要だ。",
         "note": "正確さへのこだわりを批判的に表すことが多い。",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "pedantic",
+        "spokenEnglish": "pedantic",
+        "displayPron": "puh-DAN-tik"
       },
       {
         "term": "flag up",
@@ -2969,7 +3734,11 @@ window.LESSONS = [
         "example": "Could you flag up any possible delays?",
         "exampleJa": "遅れが生じそうなら知らせてもらえますか。",
         "note": "英国でよく使う表現。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "flag sth up",
+        "spokenEnglish": "flag something up",
+        "displayPron": "flag sum-thing UP",
+        "displayMeaning": "〜（問題など）を指摘する、知らせる"
       },
       {
         "term": "clear up",
@@ -2979,7 +3748,11 @@ window.LESSONS = [
         "example": "A quick phone call should clear up the misunderstanding.",
         "exampleJa": "短い電話で誤解が解けるはずだ。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "clear sth up",
+        "spokenEnglish": "clear something up",
+        "displayPron": "kleer sum-thing UP",
+        "displayMeaning": "〜（誤解など）を解消する"
       }
     ],
     "exercises": [
@@ -3003,6 +3776,16 @@ window.LESSONS = [
         "ja": "彼女に電話して誤解を解消した。",
         "en": "I rang her to clear up the misunderstanding."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -3043,7 +3826,11 @@ window.LESSONS = [
         "example": "Our hosts really made us feel at home.",
         "exampleJa": "招待してくれた人たちは本当にくつろがせてくれた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "make sb feel at home",
+        "spokenEnglish": "make somebody feel at home",
+        "displayPron": "mayk sum-buh-dee feel at HOHM",
+        "displayMeaning": "〜をくつろがせる"
       },
       {
         "term": "platter",
@@ -3053,7 +3840,10 @@ window.LESSONS = [
         "example": "Serve the sandwiches on a large platter.",
         "exampleJa": "サンドイッチを大皿に盛って。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a platter",
+        "spokenEnglish": "a platter",
+        "displayPron": "uh PLAT-ur"
       },
       {
         "term": "jug",
@@ -3063,7 +3853,10 @@ window.LESSONS = [
         "example": "Could we have another jug of water, please?",
         "exampleJa": "水をもう一差しお願いします。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a jug",
+        "spokenEnglish": "a jug",
+        "displayPron": "uh JUG"
       },
       {
         "term": "lend a hand",
@@ -3073,7 +3866,10 @@ window.LESSONS = [
         "example": "Could you lend a hand with these boxes?",
         "exampleJa": "この箱を運ぶのを手伝ってくれる？",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "lend a hand",
+        "spokenEnglish": "lend a hand",
+        "displayPron": "lend uh HAND"
       },
       {
         "term": "lay the table",
@@ -3083,7 +3879,10 @@ window.LESSONS = [
         "example": "I'll lay the table while you finish cooking.",
         "exampleJa": "あなたが料理を終える間に食卓を準備するね。",
         "note": "英国で一般的。set the table も通じる。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "lay the table",
+        "spokenEnglish": "lay the table",
+        "displayPron": "lay dhuh TAY-buhl"
       },
       {
         "term": "help oneself to",
@@ -3093,7 +3892,11 @@ window.LESSONS = [
         "example": "Help yourself to some biscuits.",
         "exampleJa": "ビスケットは自由に取ってね。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "help oneself to sth",
+        "spokenEnglish": "help oneself to something",
+        "displayPron": "help wun-SELF too sum-thing",
+        "displayMeaning": "〜を自由に取る"
       },
       {
         "term": "exuberant",
@@ -3103,7 +3906,10 @@ window.LESSONS = [
         "example": "She gave us an exuberant welcome.",
         "exampleJa": "彼女は私たちをとても元気よく迎えてくれた。",
         "note": "",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "exuberant",
+        "spokenEnglish": "exuberant",
+        "displayPron": "ig-ZYOO-bur-uhnt"
       },
       {
         "term": "do the washing-up",
@@ -3113,7 +3919,10 @@ window.LESSONS = [
         "example": "I'll do the washing-up tonight.",
         "exampleJa": "今晩は私が洗い物をするね。",
         "note": "英国の家庭でよく使う。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "do the washing-up",
+        "spokenEnglish": "do the washing-up",
+        "displayPron": "doo dhuh WOSH-ing-UP"
       }
     ],
     "exercises": [
@@ -3137,6 +3946,16 @@ window.LESSONS = [
         "ja": "今日は洗い物をする気になれない。",
         "en": "I don't feel like doing the washing-up today."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -3177,7 +3996,11 @@ window.LESSONS = [
         "example": "I've mislaid my glasses again.",
         "exampleJa": "また眼鏡をどこかに置き忘れた。",
         "note": "lose より一時的に見つからない感じ。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "mislay sth",
+        "spokenEnglish": "mislay something",
+        "displayPron": "mis-LAY sum-thing",
+        "displayMeaning": "〜を置き忘れる、置き場所を忘れる"
       },
       {
         "term": "dish",
@@ -3187,7 +4010,10 @@ window.LESSONS = [
         "example": "There's a dish by the door for loose change.",
         "exampleJa": "ドアのそばに小銭用の小皿がある。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a dish",
+        "spokenEnglish": "a dish",
+        "displayPron": "uh DISH"
       },
       {
         "term": "cushion",
@@ -3197,7 +4023,10 @@ window.LESSONS = [
         "example": "I found the remote under a cushion.",
         "exampleJa": "リモコンがクッションの下にあった。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a cushion",
+        "spokenEnglish": "a cushion",
+        "displayPron": "uh KUUSH-uhn"
       },
       {
         "term": "ransack",
@@ -3207,7 +4036,11 @@ window.LESSONS = [
         "example": "We ransacked the cupboard looking for the spare key.",
         "exampleJa": "予備の鍵を探して戸棚をひっくり返した。",
         "note": "元々、荒らすように探すという強い意味。",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "ransack sth",
+        "spokenEnglish": "ransack something",
+        "displayPron": "RAN-sak sum-thing",
+        "displayMeaning": "〜をくまなく探す、ひっかき回す"
       },
       {
         "term": "retrace one's steps",
@@ -3217,7 +4050,10 @@ window.LESSONS = [
         "example": "I retraced my steps and found my wallet.",
         "exampleJa": "来た道を戻って財布を見つけた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "retrace one's steps",
+        "spokenEnglish": "retrace one's steps",
+        "displayPron": "ree-TRAYS wunz STEPS"
       },
       {
         "term": "dawn on someone",
@@ -3227,7 +4063,11 @@ window.LESSONS = [
         "example": "It dawned on me that I'd got the wrong date.",
         "exampleJa": "日付を間違えていたことにふと気づいた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "dawn on sb",
+        "spokenEnglish": "dawn on somebody",
+        "displayPron": "DAWN on sum-buh-dee",
+        "displayMeaning": "〜がふと気づく、ふと理解する"
       },
       {
         "term": "side pocket",
@@ -3237,7 +4077,10 @@ window.LESSONS = [
         "example": "Keep your ticket in the side pocket.",
         "exampleJa": "切符は脇のポケットに入れておいて。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a side pocket",
+        "spokenEnglish": "a side pocket",
+        "displayPron": "uh SIGHD POK-it"
       },
       {
         "term": "get into the habit of",
@@ -3247,7 +4090,11 @@ window.LESSONS = [
         "example": "Get into the habit of checking the door before bed.",
         "exampleJa": "寝る前にドアを確認する習慣をつけよう。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "get into the habit of doing sth",
+        "spokenEnglish": "get into the habit of doing something",
+        "displayPron": "get in-too dhuh HAB-it uhv doo-ing sum-thing",
+        "displayMeaning": "〜する習慣を身につける"
       }
     ],
     "exercises": [
@@ -3271,6 +4118,16 @@ window.LESSONS = [
         "ja": "出かける前に天気を確認する習慣をつけたい。",
         "en": "I want to get into the habit of checking the weather before going out."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -3311,7 +4168,10 @@ window.LESSONS = [
         "example": "A parcel arrived while I was out.",
         "exampleJa": "外出中に小包が届いた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a parcel",
+        "spokenEnglish": "a parcel",
+        "displayPron": "uh PAR-suhl"
       },
       {
         "term": "doorstep",
@@ -3321,7 +4181,10 @@ window.LESSONS = [
         "example": "Someone left some flowers on my doorstep.",
         "exampleJa": "誰かが玄関先に花を置いてくれた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a doorstep",
+        "spokenEnglish": "a doorstep",
+        "displayPron": "uh DOR-step"
       },
       {
         "term": "cryptic",
@@ -3331,7 +4194,10 @@ window.LESSONS = [
         "example": "He sent me a rather cryptic message.",
         "exampleJa": "彼からちょっと謎めいたメッセージが来た。",
         "note": "",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "cryptic",
+        "spokenEnglish": "cryptic",
+        "displayPron": "KRIP-tik"
       },
       {
         "term": "get in touch with",
@@ -3341,7 +4207,11 @@ window.LESSONS = [
         "example": "I'll get in touch with the landlord.",
         "exampleJa": "大家さんに連絡するね。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "get in touch with sb",
+        "spokenEnglish": "get in touch with somebody",
+        "displayPron": "get in TUCH widh sum-buh-dee",
+        "displayMeaning": "〜に連絡する"
       },
       {
         "term": "look into",
@@ -3351,7 +4221,11 @@ window.LESSONS = [
         "example": "We're looking into the cause of the error.",
         "exampleJa": "エラーの原因を調べています。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "look into sth",
+        "spokenEnglish": "look into something",
+        "displayPron": "luuk IN-too sum-thing",
+        "displayMeaning": "〜を調べる"
       },
       {
         "term": "next-door neighbour",
@@ -3361,7 +4235,10 @@ window.LESSONS = [
         "example": "My next-door neighbour watered my plants while I was away.",
         "exampleJa": "留守の間、隣の人が植木に水をやってくれた。",
         "note": "next door は副詞、next-door は名詞の前の形容詞。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a next-door neighbour",
+        "spokenEnglish": "a next-door neighbour",
+        "displayPron": "uh nekst-dor NAY-bur"
       },
       {
         "term": "letterbox",
@@ -3371,7 +4248,10 @@ window.LESSONS = [
         "example": "The key won't fit through the letterbox.",
         "exampleJa": "鍵は郵便受けの口を通らない。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a letterbox",
+        "spokenEnglish": "a letterbox",
+        "displayPron": "uh LET-ur-boks"
       },
       {
         "term": "knock on the door",
@@ -3381,7 +4261,10 @@ window.LESSONS = [
         "example": "Someone knocked on the door just as I sat down.",
         "exampleJa": "座った途端に誰かがドアをノックした。",
         "note": "knock at the door も自然な言い方。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "knock on the door",
+        "spokenEnglish": "knock on the door",
+        "displayPron": "nok on dhuh DOR"
       }
     ],
     "exercises": [
@@ -3405,6 +4288,16 @@ window.LESSONS = [
         "ja": "入る前にドアをノックしてね。",
         "en": "Knock on the door before you come in."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -3445,7 +4338,11 @@ window.LESSONS = [
         "example": "This chest of drawers takes up half the wall.",
         "exampleJa": "このたんすは壁の半分を占めている。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "take up sth",
+        "spokenEnglish": "take up something",
+        "displayPron": "tayk UP sum-thing",
+        "displayMeaning": "〜（場所・時間など）を占める"
       },
       {
         "term": "tape measure",
@@ -3455,7 +4352,10 @@ window.LESSONS = [
         "example": "Have you got a tape measure I could borrow?",
         "exampleJa": "借りられるメジャーはある？",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a tape measure",
+        "spokenEnglish": "a tape measure",
+        "displayPron": "uh TAYP MEZH-ur"
       },
       {
         "term": "backrest",
@@ -3465,7 +4365,10 @@ window.LESSONS = [
         "example": "You can adjust the angle of the backrest.",
         "exampleJa": "背もたれの角度を調整できる。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a backrest",
+        "spokenEnglish": "a backrest",
+        "displayPron": "uh BAK-rest"
       },
       {
         "term": "upholstery",
@@ -3475,7 +4378,10 @@ window.LESSONS = [
         "example": "The upholstery needs a thorough clean.",
         "exampleJa": "張り地を徹底的に掃除する必要がある。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "upholstery",
+        "spokenEnglish": "upholstery",
+        "displayPron": "up-HOHL-stur-ee"
       },
       {
         "term": "settle for",
@@ -3485,7 +4391,11 @@ window.LESSONS = [
         "example": "I didn't want to settle for second best.",
         "exampleJa": "次善の選択で妥協したくなかった。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "settle for sth",
+        "spokenEnglish": "settle for something",
+        "displayPron": "SET-uhl for sum-thing",
+        "displayMeaning": "〜で妥協する"
       },
       {
         "term": "salient",
@@ -3495,7 +4405,10 @@ window.LESSONS = [
         "example": "She summarised the salient points of the discussion.",
         "exampleJa": "彼女は議論の重要な点をまとめた。",
         "note": "少し硬め。日常なら main、key もよく使う。",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "salient",
+        "spokenEnglish": "salient",
+        "displayPron": "SAY-lee-uhnt"
       },
       {
         "term": "hold off",
@@ -3505,7 +4418,10 @@ window.LESSONS = [
         "example": "Let's hold off until we've seen the other options.",
         "exampleJa": "ほかの選択肢を見てからにしよう。",
         "note": "hold off doing something（〜するのを控える）も使える。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "hold off",
+        "spokenEnglish": "hold off",
+        "displayPron": "hohld OF"
       },
       {
         "term": "be swayed by",
@@ -3515,7 +4431,11 @@ window.LESSONS = [
         "example": "I was swayed by the positive reviews.",
         "exampleJa": "好意的なレビューに影響された。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "be swayed by sth",
+        "spokenEnglish": "be swayed by something",
+        "displayPron": "bee SWAYD bigh sum-thing",
+        "displayMeaning": "〜に影響される、心を動かされる"
       }
     ],
     "exercises": [
@@ -3539,6 +4459,16 @@ window.LESSONS = [
         "ja": "特別価格に惑わされないようにしよう。",
         "en": "Let's not be swayed by the special price."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -3579,7 +4509,11 @@ window.LESSONS = [
         "example": "Don't squander the opportunity you've been given.",
         "exampleJa": "与えられた機会を無駄にしないで。",
         "note": "waste より強く非難する響き。",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "squander sth",
+        "spokenEnglish": "squander something",
+        "displayPron": "SKWON-dur sum-thing",
+        "displayMeaning": "〜を浪費する、無駄にする"
       },
       {
         "term": "envelope",
@@ -3589,7 +4523,10 @@ window.LESSONS = [
         "example": "Put the documents in a large envelope.",
         "exampleJa": "書類を大きな封筒に入れて。",
         "note": "封筒を指す名詞。envelop（包み込む）とは発音が異なる。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "an envelope",
+        "spokenEnglish": "an envelope",
+        "displayPron": "uhn EN-vuh-lohp"
       },
       {
         "term": "add up",
@@ -3599,7 +4536,11 @@ window.LESSONS = [
         "example": "Add up all the bills before you pay.",
         "exampleJa": "支払う前に請求書の金額を合計して。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "add sth up",
+        "spokenEnglish": "add something up",
+        "displayPron": "ad sum-thing UP",
+        "displayMeaning": "〜を合計する"
       },
       {
         "term": "takeaway",
@@ -3609,7 +4550,10 @@ window.LESSONS = [
         "example": "Shall we get a takeaway tonight?",
         "exampleJa": "今晩はテイクアウトにしない？",
         "note": "英国英語。米国では takeout が一般的。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a takeaway",
+        "spokenEnglish": "a takeaway",
+        "displayPron": "uh TAYK-uh-way"
       },
       {
         "term": "set aside",
@@ -3619,7 +4563,11 @@ window.LESSONS = [
         "example": "I set aside an hour for reading every evening.",
         "exampleJa": "毎晩読書のために1時間確保している。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "set sth aside",
+        "spokenEnglish": "set something aside",
+        "displayPron": "set sum-thing uh-SIGHD",
+        "displayMeaning": "〜を取っておく、確保する"
       },
       {
         "term": "cut out",
@@ -3629,7 +4577,11 @@ window.LESSONS = [
         "example": "I've cut out sugary drinks.",
         "exampleJa": "甘い飲み物は一切やめた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "cut sth out",
+        "spokenEnglish": "cut something out",
+        "displayPron": "kut sum-thing OWT",
+        "displayMeaning": "〜を完全にやめる"
       },
       {
         "term": "cut back on",
@@ -3639,7 +4591,11 @@ window.LESSONS = [
         "example": "We're trying to cut back on electricity use.",
         "exampleJa": "電気の使用量を減らそうとしている。",
         "note": "cut out は全廃、cut back on は削減。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "cut back on sth",
+        "spokenEnglish": "cut back on something",
+        "displayPron": "kut bak ON sum-thing",
+        "displayMeaning": "〜の量や頻度を減らす"
       },
       {
         "term": "leeway",
@@ -3649,7 +4605,10 @@ window.LESSONS = [
         "example": "Allow yourself a little leeway with the deadline.",
         "exampleJa": "締め切りには少し余裕を持たせて。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "leeway",
+        "spokenEnglish": "leeway",
+        "displayPron": "LEE-way"
       }
     ],
     "exercises": [
@@ -3673,6 +4632,16 @@ window.LESSONS = [
         "ja": "電車が遅れる場合に備えて少し余裕を持たせよう。",
         "en": "Let's allow a little leeway in case the train is late."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -3713,7 +4682,10 @@ window.LESSONS = [
         "example": "I usually sweep my fringe to one side.",
         "exampleJa": "普段は前髪を片側に流している。",
         "note": "米国では bangs。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a fringe",
+        "spokenEnglish": "a fringe",
+        "displayPron": "uh FRINJ"
       },
       {
         "term": "trim",
@@ -3723,7 +4695,10 @@ window.LESSONS = [
         "example": "Could I just have a trim, please?",
         "exampleJa": "少し整えてもらうだけでいいです。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a trim",
+        "spokenEnglish": "a trim",
+        "displayPron": "uh TRIM"
       },
       {
         "term": "take a little off",
@@ -3733,7 +4708,11 @@ window.LESSONS = [
         "example": "Could you take a little off the top?",
         "exampleJa": "上の髪を少し切ってもらえますか。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "take a little off sth",
+        "spokenEnglish": "take a little off something",
+        "displayPron": "tayk uh LIT-uhl OF sum-thing",
+        "displayMeaning": "〜を少し切る、少し減らす"
       },
       {
         "term": "back of one's neck",
@@ -3743,7 +4722,10 @@ window.LESSONS = [
         "example": "I could feel the sun on the back of my neck.",
         "exampleJa": "うなじに太陽の光が当たるのを感じた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "the back of one's neck",
+        "spokenEnglish": "the back of one's neck",
+        "displayPron": "dhuh BAK uhv wunz NEK"
       },
       {
         "term": "allay",
@@ -3753,7 +4735,11 @@ window.LESSONS = [
         "example": "The explanation helped allay my concerns.",
         "exampleJa": "その説明で不安が和らいだ。",
         "note": "allay fears/concerns の形でよく使う。",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "allay sth",
+        "spokenEnglish": "allay something",
+        "displayPron": "uh-LAY sum-thing",
+        "displayMeaning": "〜（不安・疑念など）を和らげる"
       },
       {
         "term": "clippers",
@@ -3763,7 +4749,10 @@ window.LESSONS = [
         "example": "The barber used clippers around my ears.",
         "exampleJa": "理容師は耳の周りにバリカンを使った。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "clippers",
+        "spokenEnglish": "clippers",
+        "displayPron": "KLIP-urz"
       },
       {
         "term": "speak up",
@@ -3773,7 +4762,10 @@ window.LESSONS = [
         "example": "Please speak up if anything is bothering you.",
         "exampleJa": "何か気になることがあれば遠慮なく言って。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "speak up",
+        "spokenEnglish": "speak up",
+        "displayPron": "speek UP"
       },
       {
         "term": "turn out",
@@ -3783,7 +4775,10 @@ window.LESSONS = [
         "example": "The cake turned out better than I expected.",
         "exampleJa": "ケーキは予想以上にうまくできた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "turn out",
+        "spokenEnglish": "turn out",
+        "displayPron": "turn OWT"
       }
     ],
     "exercises": [
@@ -3807,6 +4802,16 @@ window.LESSONS = [
         "ja": "料理が予想以上にうまくできた。",
         "en": "The meal turned out better than I'd expected."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -3847,7 +4852,11 @@ window.LESSONS = [
         "example": "Can you fit in another appointment on Friday?",
         "exampleJa": "金曜にもう一件予約を入れられる？",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "fit sth in",
+        "spokenEnglish": "fit something in",
+        "displayPron": "fit sum-thing IN",
+        "displayMeaning": "〜を予定に組み込む、時間を確保する"
       },
       {
         "term": "booking",
@@ -3857,7 +4866,10 @@ window.LESSONS = [
         "example": "I'd like to change my booking.",
         "exampleJa": "予約を変更したいのですが。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a booking",
+        "spokenEnglish": "a booking",
+        "displayPron": "uh BUUK-ing"
       },
       {
         "term": "call something off",
@@ -3867,7 +4879,11 @@ window.LESSONS = [
         "example": "They called the picnic off because of the rain.",
         "exampleJa": "雨のためピクニックを中止した。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "call sth off",
+        "spokenEnglish": "call something off",
+        "displayPron": "kawl SUM-thing OF",
+        "displayMeaning": "〜（予定など）を中止する"
       },
       {
         "term": "postpone",
@@ -3877,7 +4893,11 @@ window.LESSONS = [
         "example": "We had to postpone the meeting until next week.",
         "exampleJa": "会議を来週まで延期しなければならなかった。",
         "note": "cancel は中止、postpone は延期。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "postpone sth",
+        "spokenEnglish": "postpone something",
+        "displayPron": "pohst-POHN sum-thing",
+        "displayMeaning": "〜を延期する"
       },
       {
         "term": "rebuff",
@@ -3887,7 +4907,11 @@ window.LESSONS = [
         "example": "They rebuffed our offer of help.",
         "exampleJa": "彼らは私たちの手助けの申し出を拒んだ。",
         "note": "refuse よりそっけなく、強く拒絶する響き。",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "rebuff sth",
+        "spokenEnglish": "rebuff something",
+        "displayPron": "ri-BUF sum-thing",
+        "displayMeaning": "〜（申し出・提案など）を拒む、はねつける"
       },
       {
         "term": "keep someone posted",
@@ -3897,7 +4921,11 @@ window.LESSONS = [
         "example": "Keep me posted on how things go.",
         "exampleJa": "どうなったか随時知らせてね。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "keep sb posted",
+        "spokenEnglish": "keep somebody posted",
+        "displayPron": "keep sum-buh-dee POH-stid",
+        "displayMeaning": "〜に進捗・状況を知らせ続ける"
       },
       {
         "term": "pencil something in",
@@ -3907,7 +4935,11 @@ window.LESSONS = [
         "example": "Let's pencil in Tuesday for now.",
         "exampleJa": "とりあえず火曜日を仮の予定にしよう。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "pencil sth in",
+        "spokenEnglish": "pencil something in",
+        "displayPron": "PEN-suhl SUM-thing IN",
+        "displayMeaning": "〜の予定を仮に入れる"
       },
       {
         "term": "stick to",
@@ -3917,7 +4949,11 @@ window.LESSONS = [
         "example": "We decided to stick to the original plan.",
         "exampleJa": "元の計画どおりにすることにした。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "stick to sth",
+        "spokenEnglish": "stick to something",
+        "displayPron": "stik TOO sum-thing",
+        "displayMeaning": "〜を守る、〜にこだわる"
       }
     ],
     "exercises": [
@@ -3941,6 +4977,16 @@ window.LESSONS = [
         "ja": "とりあえず木曜日を仮の予定にしておこう。",
         "en": "Let's pencil in Thursday for now."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -3981,7 +5027,11 @@ window.LESSONS = [
         "example": "We’re low on milk, so I’ll get some later.",
         "exampleJa": "牛乳が残り少ないので、後で買ってくるよ。",
         "note": "完全になくなったわけではない。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "be low on sth",
+        "spokenEnglish": "be low on something",
+        "displayPron": "bee LOH on sum-thing",
+        "displayMeaning": "〜が残り少ない"
       },
       {
         "term": "screenshot",
@@ -3991,7 +5041,10 @@ window.LESSONS = [
         "example": "Send me a screenshot of the error message.",
         "exampleJa": "エラーメッセージのスクリーンショットを送って。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a screenshot",
+        "spokenEnglish": "a screenshot",
+        "displayPron": "uh SKREEN-shot"
       },
       {
         "term": "duplicate",
@@ -4001,7 +5054,10 @@ window.LESSONS = [
         "example": "The software detects duplicate files.",
         "exampleJa": "そのソフトは重複ファイルを検出する。",
         "note": "動詞としては語末の発音が kayt になる。",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a duplicate",
+        "spokenEnglish": "a duplicate",
+        "displayPron": "uh JOO-pli-kuht"
       },
       {
         "term": "propensity",
@@ -4011,7 +5067,10 @@ window.LESSONS = [
         "example": "I've got a propensity to overthink things.",
         "exampleJa": "私は物事を考えすぎる傾向がある。",
         "note": "少し硬め。日常なら tendency が自然なことも多い。",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "a propensity",
+        "spokenEnglish": "a propensity",
+        "displayPron": "uh pruh-PEN-suh-tee"
       },
       {
         "term": "blurry",
@@ -4021,7 +5080,10 @@ window.LESSONS = [
         "example": "The photo is a little blurry.",
         "exampleJa": "その写真は少しぼやけている。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "blurry",
+        "spokenEnglish": "blurry",
+        "displayPron": "BLUR-ee"
       },
       {
         "term": "back up",
@@ -4031,7 +5093,11 @@ window.LESSONS = [
         "example": "Back up your files before updating the app.",
         "exampleJa": "アプリを更新する前にファイルをバックアップして。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "back sth up",
+        "spokenEnglish": "back something up",
+        "displayPron": "bak sum-thing UP",
+        "displayMeaning": "〜をバックアップする"
       },
       {
         "term": "get rid of",
@@ -4041,7 +5107,11 @@ window.LESSONS = [
         "example": "I need to get rid of these old magazines.",
         "exampleJa": "この古い雑誌を処分しないと。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "get rid of sth",
+        "spokenEnglish": "get rid of something",
+        "displayPron": "get RID uhv sum-thing",
+        "displayMeaning": "〜を処分する、取り除く"
       },
       {
         "term": "free up",
@@ -4051,7 +5121,11 @@ window.LESSONS = [
         "example": "Deleting the video freed up a lot of storage.",
         "exampleJa": "動画を削除してかなりの容量が空いた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "free sth up",
+        "spokenEnglish": "free something up",
+        "displayPron": "free sum-thing UP",
+        "displayMeaning": "〜の容量や時間を空ける"
       }
     ],
     "exercises": [
@@ -4075,6 +5149,16 @@ window.LESSONS = [
         "ja": "不要なアプリを削除すれば容量が空く。",
         "en": "Getting rid of unnecessary apps will free up some space."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   {
@@ -4115,7 +5199,10 @@ window.LESSONS = [
         "example": "There's some spare paper in the bottom drawer.",
         "exampleJa": "一番下の引き出しに予備の紙がある。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a drawer",
+        "spokenEnglish": "a drawer",
+        "displayPron": "uh DROR"
       },
       {
         "term": "put something off",
@@ -4125,7 +5212,11 @@ window.LESSONS = [
         "example": "Don't put the decision off any longer.",
         "exampleJa": "これ以上決断を先延ばしにしないで。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "put sth off",
+        "spokenEnglish": "put something off",
+        "displayPron": "puut SUM-thing OF",
+        "displayMeaning": "〜を先延ばしにする"
       },
       {
         "term": "toolbox",
@@ -4135,7 +5226,10 @@ window.LESSONS = [
         "example": "Do you keep a toolbox in the garage?",
         "exampleJa": "車庫に工具箱を置いている？",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "a toolbox",
+        "spokenEnglish": "a toolbox",
+        "displayPron": "uh TOOL-boks"
       },
       {
         "term": "drag on",
@@ -4145,7 +5239,10 @@ window.LESSONS = [
         "example": "The discussion dragged on for hours.",
         "exampleJa": "議論が何時間も長引いた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "drag on",
+        "spokenEnglish": "drag on",
+        "displayPron": "drag ON"
       },
       {
         "term": "feat",
@@ -4155,7 +5252,10 @@ window.LESSONS = [
         "example": "Running a marathon is quite a feat.",
         "exampleJa": "マラソンを走り切るのは大した偉業だ。",
         "note": "",
-        "eiken": true
+        "eiken": true,
+        "displayTerm": "a feat",
+        "spokenEnglish": "a feat",
+        "displayPron": "uh FEET"
       },
       {
         "term": "mean to",
@@ -4165,7 +5265,11 @@ window.LESSONS = [
         "example": "I've been meaning to ring you all week.",
         "exampleJa": "今週ずっとあなたに電話しようと思っていた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "mean to do sth",
+        "spokenEnglish": "mean to do something",
+        "displayPron": "MEEN tuh doo sum-thing",
+        "displayMeaning": "〜するつもりでいる"
       },
       {
         "term": "make a start on",
@@ -4175,7 +5279,11 @@ window.LESSONS = [
         "example": "I'll make a start on the report tomorrow.",
         "exampleJa": "明日、報告書に取りかかるね。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "make a start on sth",
+        "spokenEnglish": "make a start on something",
+        "displayPron": "mayk uh START on sum-thing",
+        "displayMeaning": "〜に取りかかる"
       },
       {
         "term": "get something done",
@@ -4185,7 +5293,11 @@ window.LESSONS = [
         "example": "I managed to get a few things done before lunch.",
         "exampleJa": "昼食前にいくつか用事を済ませることができた。",
         "note": "",
-        "eiken": false
+        "eiken": false,
+        "displayTerm": "get sth done",
+        "spokenEnglish": "get something done",
+        "displayPron": "get SUM-thing DUN",
+        "displayMeaning": "〜を済ませる、やり遂げる"
       }
     ],
     "exercises": [
@@ -4209,6 +5321,16 @@ window.LESSONS = [
         "ja": "午前中にいくつか用事を済ませたい。",
         "en": "I'd like to get a few things done in the morning."
       }
+    ],
+    "targetIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   }
 ];
