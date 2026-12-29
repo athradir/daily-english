@@ -1,4 +1,4 @@
-const CACHE='daily-english-v7-20261229';
+const CACHE='daily-english-v8-20261229';
 const FILES=['./','./index.html','./style.css','./app.js','./listening.js','./lessons.js','./audio-manifest.js','./manifest.webmanifest','./icon-a-192.png','./icon-a-512.png','./icon-a-maskable-512.png','./fonts/NotoSans.ttf','./fonts/Literata.ttf','./fonts/NotoSansJP.woff2',...Array.from({length:30},(_,i)=>'./audio/lesson-'+String(i+1).padStart(3,'0')+'.mp3'),...Array.from({length:30},(_,i)=>'./audio/vocabulary-'+String(i+1).padStart(3,'0')+'.mp3')];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('daily-english-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
